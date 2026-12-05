@@ -1,0 +1,37 @@
+# Dependency set for the pipeline.
+#
+# For the exact environment the paper numbers were produced with, use
+# environment-paper.yml instead: Python 3.12, CUDA 12.4, torch 2.4.1,
+# torchvision 0.19.1. That is the reference environment and it is what the
+# reported results were obtained on.
+#
+# This pip file pins a security-maintained torch baseline, because the 2.4.1 wheel
+# no longer receives security fixes. The API surface used by this code is the same
+# across those releases. Install a matching torch and torchvision wheel for your
+# driver first, then run
+#
+#   pip install -r requirements.txt
+
+torch>=2.8.0
+torchvision>=0.23.0
+
+numpy==2.4.3
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.7.2
+scikit-image==0.26.0
+statsmodels==0.14.6
+
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==12.1.1
+opencv-python==4.13.0.92
+openpyxl==3.1.5
+tqdm==4.67.3
+joblib==1.5.3
+
+# Pre-trained vision and vision-language backbones
+timm==1.0.22
+transformers==5.2.0
+open-clip-torch==3.2.0
+einops==0.8.2
