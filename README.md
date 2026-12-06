@@ -3,9 +3,7 @@
 Official code for the paper:
 
 > **Frozen-feature evaluation of pre-trained vision backbones in remote sensing: Protocol dependence and associations between feature geometry and task performance**
-> Wanjie Lu, Chaoyang Niu, Yuanli Li, Wei Liu, Bao Zhu
-> *ISPRS Journal of Photogrammetry and Remote Sensing*
-
+> 
 This repository implements **FrozenBench**, a frozen-feature evaluation suite built on a common feature-extraction pipeline. It characterizes the feature-space geometry, representational relationships, and frozen downstream utility of **32 pre-trained vision backbones** from **15 pre-training families** across **12 public remote-sensing (RS) datasets** — six for image-level classification and six for object-crop evaluation — **without updating any backbone parameter and without training any task head in the primary evaluation**.
 
 The suite combines **four analysis modules** with **three paired protocol checks**:
@@ -270,8 +268,8 @@ If you find this code useful in your research, please consider citing the paper:
 @article{lu2026frozen,
   title   = {Frozen-feature evaluation of pre-trained vision backbones in remote sensing:
              Protocol dependence and associations between feature geometry and task performance},
-  author  = {Lu, Wanjie and Niu, Chaoyang and Li, Yuanli and Liu, Wei and Zhu, Bao},
-  journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+  author  = {XXXX},
+  journal = {XXXX},
   year    = {2026}
 }
 ```
