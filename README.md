@@ -281,7 +281,7 @@ The source code, environment specification, evaluation scripts, model revisions,
 (tag `v1.0-release`, which reproduces every table and figure of the article).
 
 The complete per-model result tables in CSV form, the plotting data sources, and the full supporting-material archive are shared as a single archive, `supporting_materials.zip`, via Baidu Netdisk (百度网盘):
-<https://pan.baidu.com/s/1JcOtfu_c8UGADhBdOgx6VQ?pwd=nmrm>
+<https://pan.baidu.com/s/1wEm5thfwIBF-hRBDzRFSDg?pwd=jbk9>
 Extraction code (提取码): `nmrm`
 
 All model weights are publicly available from Hugging Face and official repositories; all datasets are public benchmarks.
